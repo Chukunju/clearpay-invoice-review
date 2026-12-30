@@ -1,6 +1,6 @@
 # ClearPay: invoice review that shows its evidence
 
-**Live prototype:** ADD LINK
+**Live prototype:** https://chukunju.github.io/clearpay-invoice-review/
 
 **Persona:** SMB Finance and Ops Managers who review vendor invoices.
 
