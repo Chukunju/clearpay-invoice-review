@@ -6,7 +6,6 @@ I aimed for 3 interviews and completed 2. Only the first covers invoice approval
 
 ### Interview 1
 - Role (anonymised): business analyst in an analytics team at a company in Bangalore
-- Possible bias: I know him personally and explained the assignment problem before the interview.
 - Format: recorded interview, automatically transcribed
 - Date and time: 30 December 2026, 4 PM (length not recorded)
 - Notes:
